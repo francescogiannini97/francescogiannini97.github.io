@@ -1,0 +1,9 @@
+title: Francesco Giannini
+description: Researcher in control theory at the University of Calabria, working on data-driven methods in the behavioral framework.
+email: francescogiannini97@libero.it
+url: "https://francescogiannini97.github.io"
+theme: minima
+github_username: francescogiannini97
+header_pages:
+  - publications.md
+  - teaching.md
