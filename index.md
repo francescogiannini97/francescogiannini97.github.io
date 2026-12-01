@@ -1,13 +1,7 @@
 ---
-title: Researcher in control theory at the University of Calabria (Italy).
+title: "About"
 ---
 
-<p style="font-size:0.85em;">🌐 <strong>English</strong> · <a href="/it/">Italiano</a> · <a href="/es/">Español</a></p>
+I am a researcher in control theory at the University of Calabria (Italy). I work on **data-driven control in the behavioral setting**, with a focus on predictive control with guarantees for unknown systems, designed directly from measured data.
 
-## Research
-
-I work on data-driven methods in the behavioral framework.
-
-**Main topics:** behavioral systems theory and Willems' fundamental lemma ·
-DeePC · Koopman operator methods (EDMD, DMDc) · set-theoretic and robust
-MPC · LMI-based synthesis.
+**Main topics:** behavioral systems theory and Willems' fundamental lemma · Data-enabled Predictive Control (DeePC) · Extended Dynamic Mode Decomposition with control (EDMDc) · set-theoretic and robust MPC · Fault detection.
