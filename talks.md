@@ -27,8 +27,3 @@ A non-technical introduction to behavioral systems theory, DeePC and Koopman met
 
 ### Autonomous Vehicle Platoons on Urban Road Networks
 <p class="page__meta">Workshop on constrained control of vehicle formations · IEEE CASE 2024</p>
-
-## Panels
-
-### Ciberseguridad e Inteligencia Artificial: Desafíos y Oportunidades
-<p class="page__meta">Round table · CIBERAI 2025</p>
