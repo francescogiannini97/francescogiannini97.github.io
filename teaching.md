@@ -10,7 +10,7 @@ An introduction to direct data-driven control methods and Koopman operator theor
 
 ## University of Calabria
 
-- **Autonomous Multi-Agent Control Systems** · M.Sc. · A.Y. 2024/25 and 2025/26 · 16 h
+- **Autonomous Multi-Agent Control Systems** · M.Sc. · A.Y. 2024/25 and 2025/26 · 16 + 16 h
 - **Optimal Control** · M.Sc. · A.Y. 2024/25 · 16 h
 - **Laboratorio di Automatica** · B.Sc. · A.Y. 2022/23 · 20 h
 
