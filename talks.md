@@ -15,7 +15,7 @@ How statistics enters direct data-driven control: behavioral trajectories, Wille
 A non-technical introduction to behavioral systems theory, DeePC and Koopman methods as tools for industrial productivity.
 
 ### Curiosity in Action: Why Research Is the Driving Force of the New Education?
-<p class="page__meta">Webinar · Universidad Estatal de Bolívar · 2026</p>
+<p class="page__meta">Webinar · Universidad Estatal de Bolívar, Ecuador · 2026</p>
 
 ### Sustainable and Resilient Intelligent Control Strategies for Vehicle Platoons on Urban Road Networks
 <p class="page__meta">CIBERAI 2025 · 1st International Congress on Cybersecurity and Artificial Intelligence, Riobamba, Ecuador</p>
