@@ -8,5 +8,5 @@ I am a researcher in control theory at the University of Calabria (Italy). I wor
 
 **Education**
 
-- **Ph.D.** in Information and Communication Technologies, Excellent cum laude, University of Calabria · January 2025
+- **Ph.D. in Information and Communication Technologies**, Excellent cum laude, University of Calabria · January 2025
 - **M.Sc. in Automation Engineering**, 110/110 cum laude, University of Calabria · September 2019
