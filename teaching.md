@@ -16,5 +16,5 @@ An introduction to direct data-driven control methods and Koopman operator theor
 
 ## Thesis co-supervision
 
-- **Fabio Petrone** · M.Sc. Automation Engineering · A.Y. 2025/26
-- **Danilo Pio Adamo** · M.Sc. Robotics and Automation Engineering · A.Y. 2025/26
+- **Fabio Petrone** · M.Sc. Automation Engineering, Unical · A.Y. 2025/26
+- **Danilo Pio Adamo** · M.Sc. Robotics and Automation Engineering, Unical · A.Y. 2025/26
