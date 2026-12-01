@@ -1,9 +1,10 @@
 ---
 title: "Teaching"
 ---
+## Escuela Superior Politécnica de Chimborazo (ESPOCH, Ecuador)
 
 **Data-Driven Control Methods for Dynamic Systems**<br>
-ESPOCH, Ecuador · 2026 · 40 h · taught in Spanish<br>
+2026 · 40 h · taught in Spanish<br>
 An introduction to direct data-driven control methods and Koopman operator theory.
 {: .notice--primary}
 
