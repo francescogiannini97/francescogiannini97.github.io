@@ -17,5 +17,3 @@ An introduction to direct data-driven control methods and Koopman operator theor
 
 - **Fabio Petrone** · M.Sc. Automation Engineering · A.Y. 2025/26
 - **Danilo Pio Adamo** · M.Sc. Robotics and Automation Engineering · A.Y. 2025/26
-
-Both theses: simulation environment, behavioral tactics and reinforcement learning for autonomous agents in RoboCup Soccer (first supervisor: L. D'Alfonso).
