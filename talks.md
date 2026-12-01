@@ -26,4 +26,4 @@ A non-technical introduction to behavioral systems theory, DeePC and Koopman met
 <p class="page__meta">CIBERAI 2025</p>
 
 ### Autonomous Vehicle Platoons on Urban Road Networks
-<p class="page__meta">Workshop on constrained control of vehicle formations · IEEE CASE 2024</p>
+<p class="page__meta">Workshop "Constrained Control of Vehicle Formations in Industry and Intelligent Transportation Systems: from Model-based to Data-driven Solutions" · IEEE CASE 2024, Bari, Italy · <a href="https://ewh.ieee.org/soc/ras/conf/fullysponsored/case/CASE%202024/web/index-15.html">Workshop page</a></p>
