@@ -11,36 +11,47 @@
 }
 
 
-/* Language switcher */
-.lang-switch {
-  margin: 1em 0;
+/* Language switcher (right column) */
+.page__content .lang-switch {
   font-family: $sans-serif;
   font-size: $type-size-6;
+
+  .lang-switch__title {
+    margin: 0 0 0.6em;
+    font-size: 1em;
+    font-weight: bold;
+  }
 
   ul {
     margin: 0;
     padding: 0;
     list-style: none;
   }
-  li { margin: 0.25em 0; }
-  a { text-decoration: none; }
-}
 
-.lang-switch__title {
-  margin: 0 0 0.5em;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
+  li {
+    display: inline-block;
+    margin: 0 1em 0 0;
+    font-size: 1em;
+  }
 
-@include breakpoint($large) {
-  .lang-switch {
-    position: fixed;
-    top: 7em;
-    right: 2em;
-    width: 140px;
-    margin: 0;
-    padding: 0.75em 1em;
-    border-left: 2px solid $border-color;
+  a {
+    color: mix(#fff, $text-color, 40%);
+    text-decoration: none;
+
+    &:hover {
+      color: $text-color;
+      text-decoration: underline;
+    }
+  }
+
+  .is-current {
+    font-weight: bold;
+  }
+
+  @include breakpoint($large) {
+    li {
+      display: block;
+      margin: 0 0 0.5em;
+    }
   }
 }
