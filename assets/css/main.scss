@@ -9,3 +9,38 @@
 .page__title {
   font-size: 0.8em !important;
 }
+
+
+/* Language switcher */
+.lang-switch {
+  margin: 1em 0;
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li { margin: 0.25em 0; }
+  a { text-decoration: none; }
+}
+
+.lang-switch__title {
+  margin: 0 0 0.5em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@include breakpoint($large) {
+  .lang-switch {
+    position: fixed;
+    top: 7em;
+    right: 2em;
+    width: 140px;
+    margin: 0;
+    padding: 0.75em 1em;
+    border-left: 2px solid $border-color;
+  }
+}
