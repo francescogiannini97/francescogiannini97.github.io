@@ -1,5 +1,6 @@
 ---
 title: "Teaching"
+ref: teaching
 ---
 ## Escuela Superior Politécnica de Chimborazo (ESPOCH, Ecuador)
 
@@ -8,7 +9,7 @@ title: "Teaching"
 An introduction to direct data-driven control methods and Koopman operator theory.
 {: .notice--primary}
 
-## University of Calabria
+## University of Calabria (UNICAL, Italy)
 
 - **Autonomous Multi-Agent Control Systems** · M.Sc. · A.Y. 2024/25 and 2025/26 · 16 + 16 h
 - **Optimal Control** · M.Sc. · A.Y. 2024/25 · 16 h
@@ -16,5 +17,5 @@ An introduction to direct data-driven control methods and Koopman operator theor
 
 ## Thesis co-supervision
 
-- **Fabio Petrone** · M.Sc. Automation Engineering, Unical · A.Y. 2025/26
-- **Danilo Pio Adamo** · M.Sc. Robotics and Automation Engineering, Unical · A.Y. 2025/26
+- **Fabio Petrone** · M.Sc. Automation Engineering, UNICAL · A.Y. 2025/26
+- **Danilo Pio Adamo** · M.Sc. Robotics and Automation Engineering, UNICAL · A.Y. 2025/26
