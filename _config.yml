@@ -34,3 +34,10 @@ defaults:
     values:
       layout: single
       author_profile: true
+      lang: en
+  - scope:
+      path: "es"
+      type: pages
+    values:
+      lang: es
+      locale: es-ES
