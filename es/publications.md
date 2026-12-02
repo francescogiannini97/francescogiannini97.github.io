@@ -12,6 +12,10 @@ Lista completa en [Google Scholar](https://scholar.google.com/citations?user=xV6
 **F. Giannini**, I. Markovsky<br>
 [Code](https://github.com/francescogiannini97/Certified_DD_fault_detection){: .btn .btn--inverse .btn--small}
 
+**Robust Data-Driven Regulation under Per-Channel Noise with Exactly Known Balance Rows**<br>
+**F. Giannini**, E. Curcio, P. Argurio<br>
+[Code](https://github.com/francescogiannini97/Robust_DD_regulation_with_known_balance_rows){: .btn .btn--inverse .btn--small}
+
 ## Artículos seleccionados en revistas sobre control basado en datos
 
 **A robust direct data-driven ellipsoidal predictive control scheme**<br>
