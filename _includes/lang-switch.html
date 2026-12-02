@@ -1,0 +1,22 @@
+{% assign page_ref = page.ref | default: "home" %}
+{% assign langs = "en:English,es:Español" | split: "," %}
+<nav class="lang-switch" aria-label="Language">
+  <p class="lang-switch__title"><i class="fas fa-globe" aria-hidden="true"></i> Language</p>
+  <ul>
+  {% for item in langs %}
+    {% assign code = item | split: ":" | first %}
+    {% assign name = item | split: ":" | last %}
+    {% assign target = site.pages | where: "ref", page_ref | where: "lang", code | first %}
+    {% unless target %}
+      {% assign target = site.pages | where: "ref", "home" | where: "lang", code | first %}
+    {% endunless %}
+    <li>
+      {% if code == page.lang %}
+        <strong aria-current="true">{{ name }}</strong>
+      {% elsif target %}
+        <a href="{{ target.url | relative_url }}" hreflang="{{ code }}" lang="{{ code }}">{{ name }}</a>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</nav>
