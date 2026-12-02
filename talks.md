@@ -2,6 +2,7 @@
 title: "Talks"
 ref: talks
 ---
+{% include lang-switch.html %}
 
 ## Invited talks
 
