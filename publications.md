@@ -6,13 +6,13 @@ ref: publications
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=xV6XPOQAAAAJ).
 
-### Selected submitted papers
+## Selected submitted papers
 
 **Certified data-driven fault detection using behavioral uncertainty quantification**<br>
 **F. Giannini**, I. Markovsky<br>
 [Code](https://github.com/francescogiannini97/Certified_DD_fault_detection){: .btn .btn--inverse .btn--small}
 
-### Selected journal articles on Data Driven control
+## Selected journal articles on Data Driven control
 
 **A robust direct data-driven ellipsoidal predictive control scheme**<br>
 **F. Giannini**, F. Ranieri<br>
@@ -20,7 +20,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=xV6XPOQA
 [DOI](https://doi.org/10.1109/LCSYS.2026.3675270){: .btn .btn--primary .btn--small}
 
 
-### Selected conference papers
+## Selected conference papers
 
 **A novel data-driven representation of linear systems based on dynamic mode decomposition with control to deal with noisy data**<br>
 **F. Giannini**<br>
