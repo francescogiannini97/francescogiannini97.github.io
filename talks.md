@@ -1,5 +1,6 @@
 ---
 title: "Talks"
+ref: talks
 ---
 
 ## Invited talks
