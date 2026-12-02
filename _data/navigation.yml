@@ -7,3 +7,13 @@ main:
     url: /talks.html
   - title: "Teaching"
     url: /teaching.html
+
+es:
+  - title: "Sobre mí"
+    url: /es/
+  - title: "Publicaciones"
+    url: /es/publications.html
+  - title: "Charlas"
+    url: /es/talks.html
+  - title: "Docencia"
+    url: /es/teaching.html
