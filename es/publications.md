@@ -1,6 +1,5 @@
 ---
 title: "Publicaciones"
-permalink: /es/
 ref: publications
 ---
 {% include lang-switch.html %}
