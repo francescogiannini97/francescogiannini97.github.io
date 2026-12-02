@@ -1,5 +1,6 @@
 ---
 title: "About"
+ref: home
 ---
 
 I am a researcher in control theory at the University of Calabria (Italy). I work on **data-driven control in the behavioral setting**, with a focus on predictive control with guarantees for unknown systems designed directly from measured data.
