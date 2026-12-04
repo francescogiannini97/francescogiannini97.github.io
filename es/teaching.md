@@ -6,7 +6,7 @@ ref: teaching
 
 ## Escuela Superior Politécnica de Chimborazo (ESPOCH, Ecuador)
 
-**Data-Driven Control Methods for Dynamic Systems**<br>
+**Métodos Data-driven para el control de sistemas dinámicos**<br>
 2026 · 40 h · impartido en español<br>
 Una introducción a los métodos de control directo basado en datos y a la teoría del operador de Koopman.
 {: .notice--primary}
