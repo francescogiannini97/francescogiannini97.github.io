@@ -51,4 +51,5 @@ A MATLAB toolbox for ellipsoidal calculus and reachability analysis of linear sy
 
 ## Awards
 **Best Paper Award**, CoDIT 2024
-"A distributed control architecture for sustainable routing decisions of autonomous vehicle platoons subject to cyber attacks", D. Famularo, F. Giannini, G. Fortino and G. Franzè. https://doi.org/10.1109/CoDIT62066.2024.10708430
+"A distributed control architecture for sustainable routing decisions of autonomous vehicle platoons subject to cyber attacks", D. Famularo, F. Giannini, G. Fortino and G. Franzè. <br>
+[DOI](https://doi.org/10.1109/CoDIT62066.2024.10708430){: .btn .btn--primary .btn--small} 
