@@ -1,0 +1,17 @@
+fg-es:
+  name: "Francesco Giannini"
+  avatar: "/profile.jpg"
+  home: "/es/"
+  bio: "Investigador posdoctoral en teoría del control en la Universidad de Calabria (Italia)"
+  location: "Rende, Italia"
+  email: "francescogiannini97@libero.it"
+  links:
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=xV6XPOQAAAAJ"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0000-0001-5892-2049"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/francescogiannini97"
