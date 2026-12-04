@@ -1,0 +1,14 @@
+en-US:
+  follow_label: "Contact:"
+  email_label: "Email"
+  menu_label: "Toggle menu"
+
+es-ES:
+  skip_links: "Saltar enlaces"
+  skip_primary_nav: "Saltar a navegación principal"
+  skip_content: "Saltar a contenido"
+  skip_footer: "Saltar a pie"
+  follow_label: "Contacto:"
+  email_label: "Correo electrónico"
+  menu_label: "Alternar menú"
+  back_to_top: "Volver arriba"
