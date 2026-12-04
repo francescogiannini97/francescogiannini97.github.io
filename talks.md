@@ -35,6 +35,8 @@ A non-technical introduction to behavioral systems theory, DeePC and Koopman met
 IEEE CoDIT 2026 · Bari, Italy · July 13–16, 2026
 Co-organized with Vahid Hamdipoor. Session P-51, July 15, 2026.
 
+The session addressed data-driven control and estimation methods that remain reliable under noise, disturbances and model uncertainty, including robust state estimation, output prediction and uncertainty-aware control synthesis.
+
 ## Editorial Service
 
 **Early-Career Editorial Board Member**, [Franklin Open](https://www.sciencedirect.com/journal/franklin-open/about/editorial-board) · November 2025–present
@@ -43,3 +45,7 @@ Co-organized with Vahid Hamdipoor. Session P-51, July 15, 2026.
 
 [Ellipsoidal Toolbox (ET) 3.0 for MATLAB](https://github.com/francescogiannini97/Ellipsoidal_Toolbox)
 A MATLAB toolbox for ellipsoidal calculus and reachability analysis of linear systems, developed in collaboration with Alex A. Kurzhanskiy.
+
+## Awards
+**Best Paper Award**, CoDIT 2024
+"A distributed control architecture for sustainable routing decisions of autonomous vehicle platoons subject to cyber attacks", D. Famularo, F. Giannini, G. Fortino and G. Franzè. https://doi.org/10.1109/CoDIT62066.2024.10708430
