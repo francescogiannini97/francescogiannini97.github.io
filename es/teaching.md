@@ -13,9 +13,9 @@ Una introducción a los métodos de control directo basado en datos y a la teor�
 
 ## Universidad de Calabria (UNICAL, Italia)
 
-- **Autonomous Multi-Agent Control Systems** · Máster · cursos 2024/25 y 2025/26 · 16 + 16 h
-- **Optimal Control** · Máster · curso 2024/25 · 16 h
-- **Laboratorio di Automatica** · Grado · curso 2022/23 · 20 h
+- **Autonomous Multi-Agent Control Systems** · Máster · cursos 2024/25 y 2025/26 · 16 + 16 h · impartido en ingles
+- **Optimal Control** · Máster · curso 2024/25 · 16 h · impartido en ingles
+- **Laboratorio di Automatica** · Grado · curso 2022/23 · 20 h  · impartido en italiano
 
 ## Codirección de tesis
 
