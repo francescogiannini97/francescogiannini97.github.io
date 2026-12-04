@@ -8,11 +8,11 @@ I am a researcher in control theory at the University of Calabria, Italy. My res
 
 My **research interests** include:
 - Behavioral systems theory and Willems' fundamental lemma.
+- Data-driven fault detection and uncertainty quantification.
 - Data-enabled Predictive Control (DeePC).
 - Extended Dynamic Mode Decomposition and Koopman-based methods.
 - Robust and set-theoretic model predictive control.
 - Ellipsoidal methods in control
-- Data-driven fault detection and uncertainty quantification.
 
 **Education**
 
