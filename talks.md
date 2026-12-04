@@ -37,7 +37,7 @@ Co-organized with Vahid Hamdipoor. Session P-51, July 15, 2026.
 
 ## Editorial Service
 
-**Early-Career Editorial Board Member**, [Franklin Open]([https://www.sciencedirect.com/journal/franklin-open/about/editorial-board]) · November 2025–present
+**Early-Career Editorial Board Member**, [Franklin Open](https://www.sciencedirect.com/journal/franklin-open/about/editorial-board) · November 2025–present
 
 ## Research Software
 
