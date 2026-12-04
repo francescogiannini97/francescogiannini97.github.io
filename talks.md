@@ -1,5 +1,5 @@
 ---
-title: "Talks"
+title: "Talks and Academic Activities"
 ref: talks
 ---
 {% include lang-switch.html %}
@@ -28,3 +28,18 @@ A non-technical introduction to behavioral systems theory, DeePC and Koopman met
 **Autonomous Vehicle Platoons on Urban Road Networks**<br>
 *Workshop talk · "Constrained Control of Vehicle Formations in Industry and Intelligent Transportation Systems: from Model-based to Data-driven Solutions" · IEEE CASE 2024 · Bari, Italy · 2024*<br>
 [Workshop page](https://ewh.ieee.org/soc/ras/conf/fullysponsored/case/CASE%202024/web/index-15.html){: .btn .btn--inverse .btn--small}
+
+## Special Session Organizer
+
+[Data-Driven Control and Estimation: Robust Methods for Noisy and Uncertain Systems](https://ieee2026codit.odoo.com/event/codit-2026-1/track/session-p-51-sp-session-data-driven-control-and-estimation-robust-methods-for-noisy-and-uncertain-systems-68)
+IEEE CoDIT 2026 · Bari, Italy · July 13–16, 2026
+Co-organized with Vahid Hamdipoor. Session P-51, July 15, 2026.
+
+## Editorial Service
+
+**Early-Career Editorial Board Member**, [Franklin Open]([https://www.sciencedirect.com/journal/franklin-open/about/editorial-board]) · November 2025–present
+
+## Research Software
+
+[Ellipsoidal Toolbox (ET) 3.0 for MATLAB](https://github.com/francescogiannini97/Ellipsoidal_Toolbox)
+A MATLAB toolbox for ellipsoidal calculus and reachability analysis of linear systems, developed in collaboration with Alex A. Kurzhanskiy.
