@@ -2,14 +2,14 @@ remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "contrast"
 
 title: "Francesco Giannini"
-description: "Researcher in control theory at the University of Calabria, working on data-driven methods in the behavioral framework."
+description: "Postdoctoral researcher in control theory at the University of Calabria, working on data-driven control in the behavioral setting."
 url: "https://francescogiannini97.github.io"
 locale: "en-US"
 
 author:
   name: "Francesco Giannini"
   avatar: "/profile.jpg"
-  bio: "Researcher in control theory at the University of Calabria (Italy)"
+  bio: "Postdoctoral researcher in control theory at the University of Calabria (Italy)"
   location: "Rende, Italy"
   email: "francescogiannini97@libero.it"
   links:
@@ -27,6 +27,9 @@ plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
 
+exclude:
+  - it/
+
 defaults:
   - scope:
       path: ""
@@ -41,3 +44,5 @@ defaults:
     values:
       lang: es
       locale: es-ES
+      author: fg-es
+      description: "Investigador posdoctoral en teoría del control en la Universidad de Calabria, especializado en control basado en datos en el marco comportamental."
