@@ -30,12 +30,25 @@ Una introducción no técnica a la teoría de sistemas comportamentales, al DeeP
 [Página del taller](https://ewh.ieee.org/soc/ras/conf/fullysponsored/case/CASE%202024/web/index-15.html){: .btn .btn--inverse .btn--small}
 
 ## Organizador de sesión especial
-**Data-Driven Control and Estimation: Robust Methods for Noisy and Uncertain Systems**
-CoDIT 2026, Bari, Italia, 13–16 de julio de 2026
-Organizada por Francesco Giannini y Vahid Hamdipoor
+
+**Data-Driven Control and Estimation: Robust Methods for Noisy and Uncertain Systems**<br>
+IEEE CoDIT 2026 · Bari, Italia · 13–16 de julio de 2026<br>
+Coorganizada con Vahid Hamdipoor. Sesión P-51, 15 de julio de 2026.<br>
+[Página de la sesión](https://ieee2026codit.odoo.com/event/codit-2026-1/track/session-p-51-sp-session-data-driven-control-and-estimation-robust-methods-for-noisy-and-uncertain-systems-68){: .btn .btn--info .btn--small}
 
 La sesión abordó métodos de control y estimación basados en datos que siguen siendo fiables ante ruido, perturbaciones e incertidumbre del modelo, incluyendo estimación robusta del estado, predicción de salidas y síntesis de control que considera la incertidumbre.
 
+## Servicio editorial
+
+**Miembro del Early-Career Editorial Board**, Franklin Open · noviembre de 2025–actualidad<br>
+[Comité editorial](https://www.sciencedirect.com/journal/franklin-open/about/editorial-board){: .btn .btn--info .btn--small}
+
+## Software de investigación
+
+**Ellipsoidal Toolbox (ET) 3.0 para MATLAB**<br>
+Un toolbox de MATLAB para el cálculo elipsoidal y el análisis de alcanzabilidad de sistemas lineales, desarrollado en colaboración con Alex A. Kurzhanskiy.<br>
+[Código](https://github.com/francescogiannini97/Ellipsoidal_Toolbox){: .btn .btn--inverse .btn--small}
+
 ## Premios
 **Best Paper Award**, CoDIT 2024
-"A distributed control architecture for sustainable routing decisions of autonomous vehicle platoons subject to cyber attacks"
+"A distributed control architecture for sustainable routing decisions of autonomous vehicle platoons subject to cyber attacks", D. Famularo, F. Giannini, G. Fortino y G. Franzè. https://doi.org/10.1109/CoDIT62066.2024.10708430
