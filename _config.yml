@@ -2,7 +2,7 @@ remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "contrast"
 
 title: "Francesco Giannini"
-description: "Postdoctoral researcher in control theory at the University of Calabria, working on data-driven control in the behavioral setting."
+description: "Researcher in control theory at the University of Calabria, working on data-driven control in the behavioral setting."
 url: "https://francescogiannini97.github.io"
 locale: "en-US"
 
