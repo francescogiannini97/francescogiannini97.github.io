@@ -31,20 +31,23 @@ A non-technical introduction to behavioral systems theory, DeePC and Koopman met
 
 ## Special Session Organizer
 
-[Data-Driven Control and Estimation: Robust Methods for Noisy and Uncertain Systems](https://ieee2026codit.odoo.com/event/codit-2026-1/track/session-p-51-sp-session-data-driven-control-and-estimation-robust-methods-for-noisy-and-uncertain-systems-68)
-IEEE CoDIT 2026 · Bari, Italy · July 13–16, 2026
-Co-organized with Vahid Hamdipoor. Session P-51, July 15, 2026.
+**Data-Driven Control and Estimation: Robust Methods for Noisy and Uncertain Systems**<br>
+IEEE CoDIT 2026 · Bari, Italy · July 13–16, 2026<br>
+Co-organized with Vahid Hamdipoor. Session P-51, July 15, 2026.<br>
+[Session page](https://ieee2026codit.odoo.com/event/codit-2026-1/track/session-p-51-sp-session-data-driven-control-and-estimation-robust-methods-for-noisy-and-uncertain-systems-68){: .btn .btn--info .btn--small}
 
 The session addressed data-driven control and estimation methods that remain reliable under noise, disturbances and model uncertainty, including robust state estimation, output prediction and uncertainty-aware control synthesis.
 
 ## Editorial Service
 
-**Early-Career Editorial Board Member**, [Franklin Open](https://www.sciencedirect.com/journal/franklin-open/about/editorial-board) · November 2025–present
+**Early-Career Editorial Board Member**, Franklin Open · November 2025–present<br>
+[Editorial board](https://www.sciencedirect.com/journal/franklin-open/about/editorial-board){: .btn .btn--info .btn--small}
 
 ## Research Software
 
-[Ellipsoidal Toolbox (ET) 3.0 for MATLAB](https://github.com/francescogiannini97/Ellipsoidal_Toolbox)
-A MATLAB toolbox for ellipsoidal calculus and reachability analysis of linear systems, developed in collaboration with Alex A. Kurzhanskiy.
+**Ellipsoidal Toolbox (ET) 3.0 for MATLAB**<br>
+A MATLAB toolbox for ellipsoidal calculus and reachability analysis of linear systems, developed in collaboration with Alex A. Kurzhanskiy.<br>
+[Code](https://github.com/francescogiannini97/Ellipsoidal_Toolbox){: .btn .btn--inverse .btn--small}
 
 ## Awards
 **Best Paper Award**, CoDIT 2024
