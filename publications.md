@@ -6,7 +6,7 @@ ref: publications
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=xV6XPOQAAAAJ).
 
-## Selected submitted papers
+<!-- ## Selected submitted papers
 
 **Certified data-driven fault detection using behavioral uncertainty quantification**<br>
 **F. Giannini**, I. Markovsky<br>
@@ -14,7 +14,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=xV6XPOQA
 
 **Robust Data-Driven Regulation under Per-Channel Noise with Exactly Known Balance Rows**<br>
 **F. Giannini**, E. Curcio, P. Argurio<br>
-[Code](https://github.com/francescogiannini97/Robust_DD_regulation_with_known_balance_rows){: .btn .btn--inverse .btn--small}
+[Code](https://github.com/francescogiannini97/Robust_DD_regulation_with_known_balance_rows){: .btn .btn--inverse .btn--small} --> 
 
 ## Selected journal articles on Data Driven control
 
