@@ -12,3 +12,14 @@ es-ES:
   email_label: "Correo electrónico"
   menu_label: "Alternar menú"
   back_to_top: "Volver arriba"
+
+  
+ca-ES:
+  skip_links: "Salta els enllaços"
+  skip_primary_nav: "Salta a la navegació principal"
+  skip_content: "Salta al contingut"
+  skip_footer: "Salta al peu"
+  follow_label: "Contacte:"
+  email_label: "Correu electrònic"
+  menu_label: "Mostra/amaga el menú"
+  back_to_top: "Torna a dalt"
