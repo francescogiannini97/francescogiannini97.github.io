@@ -23,6 +23,11 @@ Lista completa en [Google Scholar](https://scholar.google.com/citations?user=xV6
 *IEEE Control Systems Letters*, 2026<br>
 [DOI](https://doi.org/10.1109/LCSYS.2026.3675270){: .btn .btn--primary .btn--small}
 
+**Robust Data-Driven Ellipsoidal Predictive Control for Uncertain Polytopic Systems**<br>
+K. Vaca, **F. Giannini**, F. Ranieri, F. Pupo<br>
+*IEEE Control Systems Letters*, 2026<br>
+[DOI](https://doi.org/10.1109/LCSYS.2026.3767016){: .btn .btn--primary .btn--small}
+
 
 ## Trabajos seleccionados presentados en congresos
 
