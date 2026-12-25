@@ -46,7 +46,7 @@ defaults:
       locale: es-ES
       author: fg-es
       description: "Investigador en teoría del control en la Universidad de Calabria."
- - scope:
+  - scope:
       path: "ca"
       type: pages
     values:
