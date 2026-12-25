@@ -3,6 +3,9 @@
 {% if lang == "es" %}
   {% assign nav_links = site.data.navigation.es %}
   {% assign home_url = "/es/" %}
+{% elsif lang == "ca" %}
+  {% assign nav_links = site.data.navigation.ca %}
+  {% assign home_url = "/ca/" %}
 {% else %}
   {% assign nav_links = site.data.navigation.main %}
   {% assign home_url = "/" %}
@@ -11,7 +14,7 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav" aria-label="{% if lang == 'es' %}Navegación principal{% else %}Primary navigation{% endif %}">
+      <nav id="site-nav" class="greedy-nav" aria-label="{% if lang == 'es' %}Navegación principal{% elsif lang == 'ca' %}Navegació principal{% else %}Primary navigation{% endif %}">
         <a class="site-title" href="{{ home_url | relative_url }}">
           {{ site.masthead_title | default: site.title | escape_once | strip }}
         </a>
