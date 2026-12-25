@@ -1,7 +1,7 @@
 {%- assign page_ref = page.ref | default: "home" -%}
-{%- assign langs = "en:English,es:Español" | split: "," -%}
+{%- assign langs = "en:English,ca:Català,es:Español" | split: "," -%}
 <aside class="sidebar__right sticky lang-switch" aria-label="Language">
-<p class="lang-switch__title"><i class="fas fa-fw fa-language" aria-hidden="true"></i> {% if page.lang == "es" %}Idioma{% else %}Language{% endif %}</p>
+<p class="lang-switch__title"><i class="fas fa-fw fa-language" aria-hidden="true"></i> {% if page.lang == "es" or page.lang == "ca" %}Idioma{% else %}Language{% endif %}</p>
 <ul>
 {%- for item in langs -%}
 {%- assign code = item | split: ":" | first -%}
