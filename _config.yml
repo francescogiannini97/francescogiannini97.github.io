@@ -45,4 +45,12 @@ defaults:
       lang: es
       locale: es-ES
       author: fg-es
-      description: "Investigador posdoctoral en teoría del control en la Universidad de Calabria, especializado en control basado en datos en el marco comportamental."
+      description: "Investigador en teoría del control en la Universidad de Calabria."
+        - scope:
+      path: "ca"
+      type: pages
+    values:
+      lang: ca
+      locale: ca-ES
+      author: fg-ca
+      description: "Investigador en teoria del control a la Universitat de Calàbria."
