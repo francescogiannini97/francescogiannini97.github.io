@@ -17,3 +17,14 @@ es:
     url: /es/talks.html
   - title: "Docencia"
     url: /es/teaching.html
+
+
+ca:
+  - title: "Sobre mi"
+    url: /ca/
+  - title: "Publicacions"
+    url: /ca/publications.html
+  - title: "Xerrades i activitats acadèmiques"
+    url: /ca/talks.html
+  - title: "Docència"
+    url: /ca/teaching.html
