@@ -16,7 +16,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=xV6XPOQA
 **F. Giannini**, E. Curcio, P. Argurio<br>
 [Code](https://github.com/francescogiannini97/Robust_DD_regulation_with_known_balance_rows){: .btn .btn--inverse .btn--small} --> 
 
-## Selected journal articles on Data Driven control
+## Selected journal articles on Data-Driven control
 
 **A robust direct data-driven ellipsoidal predictive control scheme**<br>
 **F. Giannini**, F. Ranieri<br>
